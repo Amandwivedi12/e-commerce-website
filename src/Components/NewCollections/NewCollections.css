@@ -1,0 +1,30 @@
+.new-collections{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 90vh;
+    margin-bottom: 520px;   
+}
+.new-collections h1{
+    color: #171717;
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+.new-collections hr{
+    width: 200px;
+    height: 5px;
+    border-radius: 10px;
+    background: #252525;
+}
+.collections{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 10px;
+    gap: 20px;  
+    row-gap: 60px; 
+}
+.collections img{
+    border: 1px solid black;
+}
